@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pandas
 numpy
 matplotlib
@@ -7,4 +8,15 @@ streamlit
 scikit-learn
 statsmodels
 openpyxl
+=======
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+scikit-learn
+statsmodels
+openpyxl
+>>>>>>> 217a69a6a4dc58eaa723b590b0c2821aa31e246f
 jupyter
